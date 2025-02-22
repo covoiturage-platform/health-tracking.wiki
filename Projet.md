@@ -626,7 +626,7 @@ db.adherents.find({
   email: { $regex: "@example.com$" },
 });
 // Exemple 2 de recherche
-db.adherents.find({ email: { $regex: "aaron.english@example.com" } });
+db.adherents.find({ email: "aaron.english@example.com" });
 ```
 
 ![Index emails adhérents](./27_1.png)
